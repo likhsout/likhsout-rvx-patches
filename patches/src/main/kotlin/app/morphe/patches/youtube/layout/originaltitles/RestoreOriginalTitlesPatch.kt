@@ -228,5 +228,28 @@ val restoreOriginalTitlesPatch = bytecodePatch(
                 )
             }
         }
+
+        // Videos of a playlist that can be edited, such as Watch later, do not use Litho.
+        val playlistVideoPresenterTypes = PlaylistVideoPresenterFingerprint.matchAll()
+            .map { it.originalClassDef.type }
+            .distinct()
+        check(playlistVideoPresenterTypes.isNotEmpty()) {
+            "No presenter of the videos of playlists that can be edited"
+        }
+        playlistVideoPresenterTypes.forEach { presenterType ->
+            val bindMatch = PlaylistVideoBindFingerprint(presenterType).match()
+            val setTitleMatch = PlaylistVideoSetTitleFingerprint(presenterType).match()
+            bindMatch.method.apply {
+                val rendererCallIndex = bindMatch.instructionMatches[1].index
+                val rendererRegister = getInstruction<FiveRegisterInstruction>(rendererCallIndex).registerC
+                val setTextIndex = setTitleMatch.instructionMatches.last().index
+                val titleViewRegister = getInstruction<FiveRegisterInstruction>(setTextIndex).registerC
+                addInstruction(
+                    setTextIndex + 1,
+                    "invoke-static { v$titleViewRegister, v$rendererRegister }, " +
+                        "$EXTENSION_CLASS->restorePlaylistVideoTitle(Landroid/widget/TextView;Ljava/lang/Object;)V"
+                )
+            }
+        }
     }
 }

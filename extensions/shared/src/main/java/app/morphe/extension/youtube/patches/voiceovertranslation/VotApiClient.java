@@ -70,6 +70,8 @@
 
 package app.morphe.extension.youtube.patches.voiceovertranslation;
 
+import app.morphe.extension.shared.requests.Requester;
+
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
@@ -530,7 +532,7 @@ public class VotApiClient {
             oauthToken = null;
         }
 
-        String cacheKey = videoUrl + "|" + sourceLang + "|" + targetLang + "|" + useLiveVoices;
+        String cacheKey = translationCacheKey(videoUrl, sourceLang, targetLang, useLiveVoices);
         CachedResult cached = translationCache.get(cacheKey);
         if (cached != null && !cached.isExpired()) {
             Logger.printDebug(() -> "VOT cache hit: " + cacheKey);
@@ -909,6 +911,17 @@ public class VotApiClient {
         clearTranslationCache();
     }
 
+    private static String translationCacheKey(
+            String videoUrl, String sourceLang, String targetLang, boolean useLiveVoices) {
+        return videoUrl + "|" + sourceLang + "|" + targetLang + "|" + useLiveVoices;
+    }
+
+    /** Discards the cached result so recovery can request a fresh audio URL. */
+    static void invalidateTranslationCacheEntry(String videoUrl, String sourceLang, String targetLang) {
+        boolean useLiveVoices = Settings.VOT_USE_LIVE_VOICES.get();
+        translationCache.remove(translationCacheKey(videoUrl, sourceLang, targetLang, useLiveVoices));
+    }
+
     /** Clears completed translation results, for example after changing the worker host. */
     public static void clearTranslationCache() {
         translationCache.clear();
@@ -924,7 +937,7 @@ public class VotApiClient {
         String workerUrl = "https://" + workerHost + path;
         Logger.printDebug(() -> "VOT sendWorkerRequest: " + method + " " + workerUrl);
 
-        HttpURLConnection connection = (HttpURLConnection) new URL(workerUrl).openConnection();
+        HttpURLConnection connection = Requester.openHttpConnection(workerUrl);
         try {
             connection.setRequestMethod(method);
             // These are the headers for the outer worker request. The Yandex headers are
@@ -975,7 +988,7 @@ public class VotApiClient {
         byte[] payloadBytes = proxy ? wrapJsonWorkerRequest(jsonBody, headers)
                 : jsonBody.getBytes(StandardCharsets.UTF_8);
 
-        HttpURLConnection connection = (HttpURLConnection) new URL(workerUrl).openConnection();
+        HttpURLConnection connection = Requester.openHttpConnection(workerUrl);
         try {
             connection.setRequestMethod("PUT");
             connection.setRequestProperty("Content-Type", "application/json");
@@ -1039,7 +1052,7 @@ public class VotApiClient {
     public static String fetchLatestProxyWorkerHost() {
         HttpURLConnection connection = null;
         try {
-            connection = (HttpURLConnection) new URL(VOT_USER_SCRIPT_URL).openConnection();
+            connection = Requester.openHttpConnection(VOT_USER_SCRIPT_URL);
             connection.setRequestMethod("GET");
             connection.setRequestProperty("User-Agent", USER_AGENT);
             connection.setConnectTimeout(CONNECT_TIMEOUT_MS);
@@ -1136,7 +1149,7 @@ public class VotApiClient {
         if (token.equals(lastValidatedToken)) return tokenIsValid;
         try {
             String url = "https://login.yandex.ru/info?format=json";
-            HttpURLConnection conn = (HttpURLConnection) new URL(url).openConnection();
+            HttpURLConnection conn = Requester.openHttpConnection(url);
             try {
                 conn.setRequestMethod("GET");
                 conn.setRequestProperty("Authorization", "OAuth " + token);

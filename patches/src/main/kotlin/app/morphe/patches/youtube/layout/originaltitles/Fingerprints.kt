@@ -164,3 +164,48 @@ internal object MinimalMiniplayerTitleViewFingerprint : Fingerprint(
         )
     )
 )
+
+/**
+ * Creates a video of a playlist that can be edited, such as Watch later, which does not use Litho.
+ * Two presenters inflate the layout, one binds the renderer and the other an object that includes it.
+ */
+internal object PlaylistVideoPresenterFingerprint : Fingerprint(
+    name = "<init>",
+    filters = listOf(
+        resourceLiteral(ResourceType.LAYOUT, "playlist_video_item"),
+    )
+)
+
+/**
+ * Binds a video of a playlist that can be edited.
+ * The renderer is the only argument of the first static call after the bound object is cast,
+ * whether the bound object is the renderer or includes it.
+ */
+internal class PlaylistVideoBindFingerprint(classType: String) : Fingerprint(
+    definingClass = classType,
+    returnType = "V",
+    parameters = listOf("L", "Ljava/lang/Object;"),
+    filters = listOf(
+        opcode(Opcode.CHECK_CAST),
+        methodCall(
+            opcode = Opcode.INVOKE_STATIC,
+            parameters = listOf("L"),
+            location = MatchAfterWithin(2)
+        ),
+        string("nested_fragment_key"),
+    )
+)
+
+internal class PlaylistVideoSetTitleFingerprint(classType: String) : Fingerprint(
+    definingClass = classType,
+    returnType = "V",
+    parameters = listOf("L", "Ljava/lang/Object;"),
+    filters = listOf(
+        methodCall(returnType = "Landroid/text/Spanned;"),
+        methodCall(
+            name = "setText",
+            parameters = listOf("Ljava/lang/CharSequence;"),
+            location = MatchAfterWithin(20)
+        )
+    )
+)

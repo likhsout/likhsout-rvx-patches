@@ -40,6 +40,8 @@
 
 package app.morphe.extension.youtube.utils;
 
+import app.morphe.extension.shared.requests.Requester;
+
 import android.os.Handler;
 import android.os.Looper;
 import android.text.TextUtils;
@@ -327,7 +329,7 @@ public class GeminiUtils {
             }
 
             URL url = new URL(BASE_API_URL + attempt.model + (requestSpec.streaming ? STREAM_ACTION : GENERATE_ACTION) + attempt.apiKey);
-            connection = (HttpURLConnection) url.openConnection();
+            connection = Requester.openHttpConnection(url);
             configureConnection(connection, requestSpec.streaming);
 
             if (requestSpec.streaming) {
