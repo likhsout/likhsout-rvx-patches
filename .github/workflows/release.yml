@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Release version (without leading v, e.g. 5.0.0-morphe.1)'
+        description: 'Release version (without leading v; leave blank to use gradle.properties)'
         required: false
-        default: '5.0.0-morphe.1'
+        default: ''
         type: string
   push:
     tags:
