@@ -1,5 +1,5 @@
 {
-  "version": "4.4.0-dev.9",
+  "version": "v5.0.0-morphe.1",
   "patches": [
     {
       "name": "Ambient mode control",
@@ -32,6 +32,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -59,6 +60,27 @@
       "options": []
     },
     {
+      "name": "Apple Music animated artwork",
+      "description": "Adds an option to show animated Apple Music album covers in the player",
+      "use": false,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch",
+        "ResourcePatch"
+      ],
+      "compatiblePackages": {
+        "com.google.android.apps.youtube.music": [
+          "9.45.51",
+          "9.40.51",
+          "9.15.51",
+          "8.30.54",
+          "8.28.54",
+          "8.12.54"
+        ]
+      },
+      "options": []
+    },
+    {
       "name": "Bitrate default value",
       "description": "Sets the audio quality to 'Always High' when you first install the app.",
       "use": true,
@@ -67,6 +89,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -103,6 +126,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -159,6 +183,7 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -227,6 +252,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -263,6 +289,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -301,7 +328,7 @@
           "title": "Version code",
           "description": "The version code to use. (1 ~ 2147483647)",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "2147483647",
           "values": {
             "Lowest": "1",
@@ -366,7 +393,7 @@
           "title": "Shorts icon style ",
           "description": "The style of the icons for the action buttons in the Shorts player.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "cairo",
           "values": {
             "Cairo": "cairo",
@@ -401,7 +428,7 @@
           "title": "App name",
           "description": "Custom app name.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": null,
           "values": null
         },
@@ -410,7 +437,7 @@
           "title": "App icon",
           "description": "Icon used by Android and selected by default in the app. Choose Custom to use the Custom icon folder, or enter a resource folder path. Mounted (root) installs require patching again to change the launcher icon.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "original",
           "values": {
             "Stock": "original",
@@ -444,7 +471,7 @@
           "title": "Custom icon",
           "description": "Folder containing custom branding resources. The folder is scanned recursively, so Android\nresource folders can be placed at the root or grouped under folders such as 'launcher',\n'header', 'splash', 'monochrome', and 'settings'.\n\nEvery resource is optional. Icon resources accept XML or PNG files. \nA launcher icon is also used for the RVX settings entry when no dedicated settings icon \nis present. A complete 'drawable/avd_anim.xml' splash takes priority over static splash images.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": null,
           "values": null
         }
@@ -462,6 +489,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -475,7 +503,7 @@
           "title": "App name",
           "description": "Custom app name.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": null,
           "values": null
         },
@@ -484,7 +512,7 @@
           "title": "App icon",
           "description": "Icon used by Android and selected by default in the app. Choose Custom to use the Custom icon folder, or enter a resource folder path. Mounted (root) installs require patching again to change the launcher icon.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "original",
           "values": {
             "Stock": "original",
@@ -511,7 +539,7 @@
           "title": "Custom icon",
           "description": "Folder containing custom branding resources. The folder is scanned recursively, so Android\nresource folders can be placed at the root or grouped under folders such as 'launcher',\n'header', 'splash', 'monochrome', and 'settings'.\n\nEvery resource is optional. Icon resources accept XML or PNG files. \nA launcher icon is also used for the RVX settings entry when no dedicated settings icon \nis present. A complete 'drawable/avd_anim.xml' splash takes priority over static splash images.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": null,
           "values": null
         }
@@ -537,7 +565,7 @@
           "title": "Double-tap to seek values",
           "description": "A list of custom Double-tap to seek lengths to be added, separated by commas.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "3, 5, 10, 15, 20, 30, 60, 120, 180",
           "values": null
         }
@@ -602,6 +630,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -621,6 +650,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -674,6 +704,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -701,6 +732,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -776,6 +808,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -910,6 +943,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -928,6 +962,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -981,6 +1016,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1027,6 +1063,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1047,6 +1084,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1138,6 +1176,47 @@
       "options": []
     },
     {
+      "name": "Glass menus",
+      "description": "Adds frosted glass menus and bottom sheets on Android 12 and newer",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch",
+        "ResourcePatch",
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.google.android.apps.youtube.music": [
+          "9.45.51",
+          "9.40.51",
+          "9.15.51",
+          "8.30.54",
+          "8.28.54",
+          "8.12.54"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Glass menus",
+      "description": "Adds frosted glass menus and bottom sheets on Android 12 and newer",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch",
+        "ResourcePatch",
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.google.android.youtube": [
+          "21.39.525",
+          "21.13.164",
+          "20.05.46"
+        ]
+      },
+      "options": []
+    },
+    {
       "name": "GmsCore support",
       "description": "Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services.",
       "use": true,
@@ -1147,6 +1226,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1160,10 +1240,11 @@
           "title": "GmsCore vendor group ID",
           "description": "The vendor's group ID for GmsCore. Do not change this option, if you do not know what you are doing.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "app.revanced",
           "values": {
             "ReVanced MicroG": "app.revanced",
+            "Morphe MicroG": "app.morphe",
             "Original MicroG": "com.google",
             "Vanced MicroG": "com.mgoogle",
             "Reseam GmsCore": "app.reseam"
@@ -1174,7 +1255,7 @@
           "title": "Check GmsCore",
           "description": "Check if GmsCore is installed on the device and has battery optimizations disabled when the app starts. \n\nIf GmsCore is not installed the app will not work, so disabling this is not recommended.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         },
@@ -1183,7 +1264,7 @@
           "title": "Disable Core Services",
           "description": "To reproduce the playback issue, several core services, including PoToken, are disabled.\n\nDo not enable this option unless you are testing at a low level.",
           "required": false,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1192,7 +1273,7 @@
           "title": "Package name of YouTube",
           "description": "The name of the package to use in GmsCore support.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "anddea.youtube",
           "values": {
             "Clone": "bill.youtube",
@@ -1204,7 +1285,7 @@
           "title": "Package name of YouTube Music",
           "description": "The name of the package to use in GmsCore support.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "anddea.youtube.music",
           "values": {
             "Clone": "bill.youtube.music",
@@ -1216,7 +1297,7 @@
           "title": "Patch all manifest components",
           "description": "Patch all permissions, intents and content provider authorities supported by GmsCore.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         }
@@ -1244,10 +1325,11 @@
           "title": "GmsCore vendor group ID",
           "description": "The vendor's group ID for GmsCore. Do not change this option, if you do not know what you are doing.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "app.revanced",
           "values": {
             "ReVanced MicroG": "app.revanced",
+            "Morphe MicroG": "app.morphe",
             "Original MicroG": "com.google",
             "Vanced MicroG": "com.mgoogle",
             "Reseam GmsCore": "app.reseam"
@@ -1258,7 +1340,7 @@
           "title": "Check GmsCore",
           "description": "Check if GmsCore is installed on the device and has battery optimizations disabled when the app starts. \n\nIf GmsCore is not installed the app will not work, so disabling this is not recommended.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         },
@@ -1267,7 +1349,7 @@
           "title": "Disable Core Services",
           "description": "To reproduce the playback issue, several core services, including PoToken, are disabled.\n\nDo not enable this option unless you are testing at a low level.",
           "required": false,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1276,7 +1358,7 @@
           "title": "Package name of YouTube",
           "description": "The name of the package to use in GmsCore support.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "anddea.youtube",
           "values": {
             "Clone": "bill.youtube",
@@ -1288,7 +1370,7 @@
           "title": "Package name of YouTube Music",
           "description": "The name of the package to use in GmsCore support.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "anddea.youtube.music",
           "values": {
             "Clone": "bill.youtube.music",
@@ -1300,7 +1382,7 @@
           "title": "Patch all manifest components",
           "description": "Patch all permissions, intents and content provider authorities supported by GmsCore.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         }
@@ -1348,6 +1430,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1371,6 +1454,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1422,6 +1506,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1533,6 +1618,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1574,6 +1660,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1633,6 +1720,7 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1663,7 +1751,7 @@
           "title": "Hide Explore",
           "description": "Hide Explore from shortcuts.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1672,7 +1760,7 @@
           "title": "Hide Subscriptions",
           "description": "Hide Subscriptions from shortcuts.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1681,7 +1769,7 @@
           "title": "Hide Search",
           "description": "Hide Search from shortcuts.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1690,7 +1778,7 @@
           "title": "Hide Shorts",
           "description": "Hide Shorts from shortcuts.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         }
@@ -1750,6 +1838,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1847,7 +1936,7 @@
           "title": "Icon type",
           "description": "The icon type.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "rounded",
           "values": {
             "Bold": "bold",
@@ -1860,7 +1949,7 @@
           "title": "Bottom margin",
           "description": "The bottom margin for the overlay buttons and timestamp.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "2.5dip",
           "values": {
             "Default": "2.5dip",
@@ -1873,7 +1962,7 @@
           "title": "Wider between-buttons space",
           "description": "Prevent adjacent button presses by increasing the horizontal spacing between buttons.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -1882,7 +1971,7 @@
           "title": "Change top buttons",
           "description": "Change the icons at the top of the player.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         }
@@ -1984,6 +2073,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -1997,7 +2087,7 @@
           "title": "Swipe to dismiss miniplayer",
           "description": "Adds an option to enable swipe to dismiss the miniplayer.\n\nIf this patch option is enabled, the empty miniplayer may not show when the miniplayer is dismissed.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         }
@@ -2066,6 +2156,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2158,6 +2249,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2197,6 +2289,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2232,6 +2325,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2275,6 +2369,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2317,6 +2412,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2353,6 +2449,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2491,7 +2588,7 @@
           "title": "RVX settings label",
           "description": "The name of the RVX settings menu.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "RVX",
           "values": {
             "ReVanced Extended": "ReVanced Extended",
@@ -2510,6 +2607,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2523,7 +2621,7 @@
           "title": "Insert position",
           "description": "The settings menu name that the RVX settings menu should be above.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "pref_key_parent_tools",
           "values": {
             "Parent settings": "pref_key_parent_tools",
@@ -2543,7 +2641,7 @@
           "title": "RVX settings label",
           "description": "The name of the RVX settings menu.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "RVX",
           "values": {
             "ReVanced Extended": "ReVanced Extended",
@@ -2562,6 +2660,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2635,6 +2734,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2683,7 +2783,7 @@
           "title": "Corner radius",
           "description": "Specify a corner radius for the snack bar.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "8.0dip",
           "values": null
         },
@@ -2692,7 +2792,7 @@
           "title": "Apply corner radius to playlist bottom bar",
           "description": "Whether to apply the same corner radius to the bottom bar of the playlist as the snack bar.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         },
@@ -2701,7 +2801,7 @@
           "title": "Dark theme background color",
           "description": "Specify a background color for the snack bar. You can specify hex color (#AARRGGBB) or color resource reference.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "@color/yt_black3",
           "values": {
             "YouTube Dark": "@color/yt_black3",
@@ -2726,7 +2826,7 @@
           "title": "Light theme background color",
           "description": "Specify a background color for the snack bar. You can specify hex color (#AARRGGBB) or color resource reference.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "@color/yt_white3",
           "values": {
             "YouTube Light": "@color/yt_white3",
@@ -2749,7 +2849,7 @@
           "title": "Stroke color",
           "description": "Specify a stroke color for the snack bar. You can specify hex color.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "",
           "values": {
             "None": "",
@@ -2769,6 +2869,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2800,7 +2901,7 @@
           "title": "New segment alignment",
           "description": "Align new segment window.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "right",
           "values": {
             "Right": "right",
@@ -2830,6 +2931,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2869,6 +2971,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -2892,7 +2995,7 @@
           "title": "Package name",
           "description": "Package name.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "",
           "values": null
         },
@@ -2901,7 +3004,7 @@
           "title": "Certificate data",
           "description": "Base64-encoded string of the certificate.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "",
           "values": null
         }
@@ -2924,6 +3027,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3005,6 +3109,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3018,7 +3123,7 @@
           "title": "Custom dark theme color",
           "description": "Static system splash color for the in-app Custom dark theme. Can be a hex color (#AARRGGBB) or a color resource reference.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "#FF000000",
           "values": {
             "Stock": "#FF0F0F0F",
@@ -3043,7 +3148,7 @@
           "title": "Precompile legacy themes (Android 8–10)",
           "description": "Precompile 15 theme palettes into resources for Android 8–10 devices. Required for theme presets on Android 8–10. On Android 11+, leave this disabled to speed up patching and reduce APK size.",
           "required": false,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         }
@@ -3075,7 +3180,7 @@
           "title": "Custom dark theme color",
           "description": "Color for the in-app Patch option and its system splash theme. Can be a hex color (#AARRGGBB) or a color resource reference.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "#FF000000",
           "values": {
             "Stock": "#FF0F0F0F",
@@ -3100,7 +3205,7 @@
           "title": "Custom light theme color",
           "description": "Color for the in-app Patch option and its system splash theme. Can be a hex color (#AARRGGBB) or a color resource reference.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "#FFFFFFFF",
           "values": {
             "White": "#FFFFFFFF",
@@ -3125,7 +3230,7 @@
           "title": "Precompile legacy themes (Android 8–10)",
           "description": "Precompile all 768 theme permutations into resources for Android 8–10 devices. Required for theme presets on Android 8–10. On Android 11+, leave this disabled to significantly speed up patching and reduce APK size.",
           "required": false,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": false,
           "values": null
         }
@@ -3145,6 +3250,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51"
         ]
@@ -3185,6 +3291,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3235,7 +3342,7 @@
           "title": "Custom translations",
           "description": "The path to the 'strings.xml' file.\nPlease note that applying the 'strings.xml' file will overwrite all existing translations.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "",
           "values": null
         },
@@ -3244,7 +3351,7 @@
           "title": "Translations to add",
           "description": "A list of translations to be added for the RVX settings, separated by commas.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "ar, az-rAZ, bn, cs-rCZ, de-rDE, el-rGR, es-rES, fa-rIR, fr-rFR, hu-rHU, in, it-rIT, iw-rIL, ja-rJP, ko-rKR, pl-rPL, pt-rBR, ru-rRU, th-rTH, tr-rTR, uk-rUA, vi-rVN, zh-rCN, zh-rTW",
           "values": null
         },
@@ -3253,7 +3360,7 @@
           "title": "String resources to keep",
           "description": "A list of string resources to be kept, separated by commas.\nString resources not in the list will be removed from the app.\n\nDefault string resource, English, is not removed.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "af, am, ar, ar-rXB, as, az, b+es+419, b+sr+Latn, be, bg, bn, bs, ca, cs, da, de, el, en-rAU, en-rCA, en-rGB, en-rIN, en-rXA, en-rXC, es, es-rUS, et, eu, fa, fi, fil-rPH, fr, fr-rCA, gl, gu, hi, hr, hu, hy, id, in, is, it, iw, ja, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, nb, ne, nl, no, or, pa, pl, pt, pt-rBR, pt-rPT, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, uz, vi, zh, zh-rCN, zh-rHK, zh-rTW, zu",
           "values": null
         }
@@ -3269,6 +3376,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3282,7 +3390,7 @@
           "title": "Custom translations",
           "description": "The path to the 'strings.xml' file.\nPlease note that applying the 'strings.xml' file will overwrite all existing translations.",
           "required": false,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "",
           "values": null
         },
@@ -3291,7 +3399,7 @@
           "title": "Translations to add",
           "description": "A list of translations to be added for the RVX settings, separated by commas.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "ar, de-rDE, es-rES, fr-rFR, hu-rHU, in, it-rIT, ja-rJP, ko-rKR, pl-rPL, pt-rBR, ru-rRU, tr-rTR, uk-rUA, zh-rCN, zh-rTW",
           "values": null
         },
@@ -3300,7 +3408,7 @@
           "title": "String resources to keep",
           "description": "A list of string resources to be kept, separated by commas.\nString resources not in the list will be removed from the app.\n\nDefault string resource, English, is not removed.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "af, am, ar, ar-rXB, as, az, b+es+419, b+sr+Latn, be, bg, bn, bs, ca, cs, da, de, el, en-rAU, en-rCA, en-rGB, en-rIN, en-rXA, en-rXC, es, es-rUS, et, eu, fa, fi, fil-rPH, fr, fr-rCA, gl, gu, hi, hr, hu, hy, id, in, is, it, iw, ja, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, nb, ne, nl, no, or, pa, pl, pt, pt-rBR, pt-rPT, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, uz, vi, zh, zh-rCN, zh-rHK, zh-rTW, zu",
           "values": null
         }
@@ -3348,6 +3456,26 @@
       "options": []
     },
     {
+      "name": "Unlock smart downloads",
+      "description": "Automatically saves songs as they play using native downloads on YouTube Music 7.25 or later",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch",
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.google.android.apps.youtube.music": [
+          "9.45.51",
+          "9.40.51",
+          "9.15.51",
+          "8.30.54",
+          "8.28.54",
+          "8.12.54"
+        ]
+      },
+      "options": []
+    },
+    {
       "name": "Video playback",
       "description": "Adds options to customize settings related to video playback, such as default video quality and playback speed.",
       "use": true,
@@ -3362,6 +3490,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3426,7 +3555,7 @@
           "title": "RVX settings menu icon",
           "description": "The icon for the RVX settings menu.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "extension",
           "values": {
             "Extension": "extension",
@@ -3443,7 +3572,7 @@
           "title": "Apply to all settings menu",
           "description": "Whether to apply Visual preferences icons to all settings menus.\n\nIf true: icons are applied to the parent PreferenceScreen of YouTube settings, the parent PreferenceScreen of RVX settings and the RVX sub-settings (if supported).\n\nIf false: icons are applied only to the parent PreferenceScreen of YouTube settings and RVX settings.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         }
@@ -3458,6 +3587,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",
@@ -3471,7 +3601,7 @@
           "title": "RVX settings menu icon",
           "description": "The icon for the RVX settings menu.",
           "required": true,
-          "type": "kotlin.String",
+          "type": "java.lang.String (Kotlin reflection is not available)",
           "default": "extension",
           "values": {
             "Extension": "extension",
@@ -3488,7 +3618,7 @@
           "title": "Apply to all settings menu",
           "description": "Whether to apply Visual preferences icons to all settings menus.\n\nIf true: icons are applied to the parent PreferenceScreen of YouTube settings, the parent PreferenceScreen of RVX settings and the RVX sub-settings (if supported).\n\nIf false: icons are applied only to the parent PreferenceScreen of YouTube settings and RVX settings.",
           "required": true,
-          "type": "kotlin.Boolean",
+          "type": "boolean (Kotlin reflection is not available)",
           "default": true,
           "values": null
         }
@@ -3523,6 +3653,7 @@
       ],
       "compatiblePackages": {
         "com.google.android.apps.youtube.music": [
+          "9.45.51",
           "9.40.51",
           "9.15.51",
           "8.30.54",

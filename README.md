@@ -48,6 +48,7 @@
 | `Fullscreen components` | Adds options to hide or change components related to fullscreen. | 21.39.525 ~ 20.05.46 |
 | `Fullscreen video scale` | Adds options to stretch or zoom videos to fill the screen in fullscreen mode. | 21.39.525 ~ 20.05.46 |
 | `Gemini` | Adds options to use Gemini for video summaries, transcription, and settings search. | 21.39.525 ~ 20.05.46 |
+| `Glass menus` | Adds frosted glass menus and bottom sheets on Android 12 and newer | 21.39.525 ~ 20.05.46 |
 | `GmsCore support` | Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services. | 21.39.525 ~ 20.05.46 |
 | `Hide Shorts dimming` | Removes, at compile time, the dimming effect at the top and bottom of Shorts videos. | 21.39.525 ~ 20.05.46 |
 | `Hide accessibility controls dialog` | Removes, at compile time, accessibility controls dialog 'Turn on accessibility controls for the video player?'. | 21.39.525 ~ 20.05.46 |
@@ -113,53 +114,56 @@
 
 | 💊 Patch | 📜 Description | 🏹 Target Version |
 |:--------:|:--------------:|:-----------------:|
-| `App refresh rate` | Adds an option to change the app refresh rate. | 9.40.51 ~ 8.12.54 |
-| `Bitrate default value` | Sets the audio quality to 'Always High' when you first install the app. | 9.40.51 ~ 8.12.54 |
-| `Bypass image region restrictions` | Adds an option to use a different host for static images, so that images blocked in some countries can be received. | 9.40.51 ~ 8.12.54 |
-| `Certificate spoof` | Enables YouTube Music to work with Android Auto by spoofing the YouTube Music certificate. | 9.40.51 ~ 8.12.54 |
-| `Change share sheet` | Adds an option to change the in-app share sheet to the system share sheet. | 9.40.51 ~ 8.12.54 |
-| `Change start page` | Adds an option to set which page the app opens in instead of the homepage. | 9.40.51 ~ 8.12.54 |
-| `Custom branding for YouTube Music` | Adds in-app app-name, launcher-icon, header, splash, and settings-icon selection. | 9.40.51 ~ 8.12.54 |
-| `Disable Cairo splash animation` | Adds an option to disable Cairo splash animation. | 9.40.51 ~ 8.12.54 |
-| `Disable QUIC protocol` | Adds an option to disable CronetEngine's QUIC protocol. | 9.40.51 ~ 8.12.54 |
-| `Disable dislike redirection` | Adds an option to disable redirection to the next track when clicking the Dislike button. | 9.40.51 ~ 8.12.54 |
-| `Disable forced auto captions` | Adds an option to disable captions from being automatically enabled. | 9.40.51 ~ 8.12.54 |
-| `Disable music video in album` | Adds option to redirect music videos from albums for non-premium users. | 9.40.51 ~ 8.12.54 |
-| `Downloads` | Adds support to download songs and playlists for offline playback in YouTube Music's own device files library and player. | 9.40.51 ~ 8.12.54 |
-| `Enable debug logging` | Adds an option for debugging. | 9.40.51 ~ 8.12.54 |
-| `Enable landscape mode` | Adds an option to enable landscape mode when rotating the screen on phones. | 9.40.51 ~ 8.12.54 |
-| `Flyout menu components` | Adds options to hide or change flyout menu components. | 9.40.51 ~ 8.12.54 |
-| `Force original audio` | Adds an option to disable audio tracks from being automatically enabled. | 9.40.51 ~ 8.12.54 |
-| `GmsCore support` | Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services. | 9.40.51 ~ 8.12.54 |
-| `Hide account components` | Adds options to hide components related to the account menu. | 9.40.51 ~ 8.12.54 |
-| `Hide action bar components` | Adds options to hide action bar components and replace the offline download button with an external download button. | 9.40.51 ~ 8.12.54 |
-| `Hide ads` | Adds options to hide ads. | 9.40.51 ~ 8.12.54 |
-| `Hide layout components` | Adds options to hide general layout components. | 9.40.51 ~ 8.12.54 |
-| `Hide overlay filter` | Removes, at compile time, the dark overlay that appears when player flyout menus are open. | 9.40.51 ~ 8.12.54 |
-| `Hide player overlay filter` | Removes, at compile time, the dark overlay that appears when single-tapping in the player. | 9.40.51 ~ 8.12.54 |
-| `Navigation bar components` | Adds options to hide or change components related to the navigation bar. | 9.40.51 ~ 8.12.54 |
-| `Player components` | Adds options to hide or change components related to the player. | 9.40.51 ~ 8.12.54 |
-| `PoToken provider` | Adds option to get PoToken using the built-in PoToken provider. | 9.40.51 ~ 8.12.54 |
-| `Remove background playback restrictions` | Removes restrictions on background playback, including for kids videos. | 9.40.51 ~ 8.12.54 |
-| `Remove viewer discretion dialog` | Adds an option to remove the dialog that appears when opening a video that has been age-restricted by accepting it automatically. This does not bypass the age restriction. | 9.40.51 ~ 8.12.54 |
-| `Restore old style library shelf` | Adds an option to return the Library tab to the old style. | 9.40.51 ~ 8.12.54 |
-| `Return YouTube Dislike` | Adds an option to show the dislike count of songs using the Return YouTube Dislike API. | 9.40.51 ~ 8.12.54 |
-| `Return YouTube Username` | Adds an option to replace YouTube handles with usernames in comments using YouTube Data API v3. | 9.40.51 ~ 8.12.54 |
-| `Sanitize sharing links` | Adds an option to sanitize sharing links by removing tracking query parameters. | 9.40.51 ~ 8.12.54 |
-| `Settings for YouTube Music` | Applies mandatory patches to implement ReVanced Extended settings into the application. | 9.40.51 ~ 8.12.54 |
-| `Settings menu filter` | Adds an option to hide items on the standard YouTube Music settings screen by their visible name. | 9.40.51 ~ 8.12.54 |
-| `Skip silence` | Adds an option to automatically skip silent pauses in audio playback. | 9.40.51 ~ 8.12.54 |
-| `SponsorBlock` | Adds options to enable and configure SponsorBlock, which can skip undesired video segments, such as non-music sections. | 9.40.51 ~ 8.12.54 |
-| `Spoof app version` | Adds options to spoof the YouTube Music client version. This can be used to restore old UI elements and features. | 9.40.51 ~ 8.12.54 |
-| `Spoof app version for lyrics` | Adds options to spoof the YouTube Music client version. This can be used to restore old lyrics UI. | 9.40.51 ~ 8.12.54 |
-| `Spoof video streams` | Adds options to spoof the client video streams to fix playback. | 9.40.51 ~ 8.12.54 |
-| `Theme` | Changes the app's dark theme to the values specified in patch options. | 9.40.51 ~ 8.12.54 |
-| `Third-party lyrics` | Adds an option to show synced lyrics with experience enhancement from 19+ providers in the lyrics panel. | 9.40.51 ~ 9.15.51 |
-| `Track crossfade` | Adds a true dual-player crossfade between consecutive tracks. Requires YouTube Music 9.00 or newer; on older versions the patch is a no-op. | 9.40.51 ~ 8.12.54 |
-| `Translations for YouTube Music` | Add translations or remove string resources. | 9.40.51 ~ 8.12.54 |
-| `Video playback` | Adds options to customize settings related to video playback, such as default video quality and playback speed. | 9.40.51 ~ 8.12.54 |
-| `Visual preferences icons for YouTube Music` | Adds icons to specific preferences in the settings. | 9.40.51 ~ 8.12.54 |
-| `Watch history` | Adds an option to change the domain of the watch history or check its status. | 9.40.51 ~ 8.12.54 |
+| `App refresh rate` | Adds an option to change the app refresh rate. | 9.45.51 ~ 8.12.54 |
+| `Apple Music animated artwork` | Adds an option to show animated Apple Music album covers in the player | 9.45.51 ~ 8.12.54 |
+| `Bitrate default value` | Sets the audio quality to 'Always High' when you first install the app. | 9.45.51 ~ 8.12.54 |
+| `Bypass image region restrictions` | Adds an option to use a different host for static images, so that images blocked in some countries can be received. | 9.45.51 ~ 8.12.54 |
+| `Certificate spoof` | Enables YouTube Music to work with Android Auto by spoofing the YouTube Music certificate. | 9.45.51 ~ 8.12.54 |
+| `Change share sheet` | Adds an option to change the in-app share sheet to the system share sheet. | 9.45.51 ~ 8.12.54 |
+| `Change start page` | Adds an option to set which page the app opens in instead of the homepage. | 9.45.51 ~ 8.12.54 |
+| `Custom branding for YouTube Music` | Adds in-app app-name, launcher-icon, header, splash, and settings-icon selection. | 9.45.51 ~ 8.12.54 |
+| `Disable Cairo splash animation` | Adds an option to disable Cairo splash animation. | 9.45.51 ~ 8.12.54 |
+| `Disable QUIC protocol` | Adds an option to disable CronetEngine's QUIC protocol. | 9.45.51 ~ 8.12.54 |
+| `Disable dislike redirection` | Adds an option to disable redirection to the next track when clicking the Dislike button. | 9.45.51 ~ 8.12.54 |
+| `Disable forced auto captions` | Adds an option to disable captions from being automatically enabled. | 9.45.51 ~ 8.12.54 |
+| `Disable music video in album` | Adds option to redirect music videos from albums for non-premium users. | 9.45.51 ~ 8.12.54 |
+| `Downloads` | Adds support to download songs and playlists for offline playback in YouTube Music's own device files library and player. | 9.45.51 ~ 8.12.54 |
+| `Enable debug logging` | Adds an option for debugging. | 9.45.51 ~ 8.12.54 |
+| `Enable landscape mode` | Adds an option to enable landscape mode when rotating the screen on phones. | 9.45.51 ~ 8.12.54 |
+| `Flyout menu components` | Adds options to hide or change flyout menu components. | 9.45.51 ~ 8.12.54 |
+| `Force original audio` | Adds an option to disable audio tracks from being automatically enabled. | 9.45.51 ~ 8.12.54 |
+| `Glass menus` | Adds frosted glass menus and bottom sheets on Android 12 and newer | 9.45.51 ~ 8.12.54 |
+| `GmsCore support` | Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services. | 9.45.51 ~ 8.12.54 |
+| `Hide account components` | Adds options to hide components related to the account menu. | 9.45.51 ~ 8.12.54 |
+| `Hide action bar components` | Adds options to hide action bar components and replace the offline download button with an external download button. | 9.45.51 ~ 8.12.54 |
+| `Hide ads` | Adds options to hide ads. | 9.45.51 ~ 8.12.54 |
+| `Hide layout components` | Adds options to hide general layout components. | 9.45.51 ~ 8.12.54 |
+| `Hide overlay filter` | Removes, at compile time, the dark overlay that appears when player flyout menus are open. | 9.45.51 ~ 8.12.54 |
+| `Hide player overlay filter` | Removes, at compile time, the dark overlay that appears when single-tapping in the player. | 9.45.51 ~ 8.12.54 |
+| `Navigation bar components` | Adds options to hide or change components related to the navigation bar. | 9.45.51 ~ 8.12.54 |
+| `Player components` | Adds options to hide or change components related to the player. | 9.45.51 ~ 8.12.54 |
+| `PoToken provider` | Adds option to get PoToken using the built-in PoToken provider. | 9.45.51 ~ 8.12.54 |
+| `Remove background playback restrictions` | Removes restrictions on background playback, including for kids videos. | 9.45.51 ~ 8.12.54 |
+| `Remove viewer discretion dialog` | Adds an option to remove the dialog that appears when opening a video that has been age-restricted by accepting it automatically. This does not bypass the age restriction. | 9.45.51 ~ 8.12.54 |
+| `Restore old style library shelf` | Adds an option to return the Library tab to the old style. | 9.45.51 ~ 8.12.54 |
+| `Return YouTube Dislike` | Adds an option to show the dislike count of songs using the Return YouTube Dislike API. | 9.45.51 ~ 8.12.54 |
+| `Return YouTube Username` | Adds an option to replace YouTube handles with usernames in comments using YouTube Data API v3. | 9.45.51 ~ 8.12.54 |
+| `Sanitize sharing links` | Adds an option to sanitize sharing links by removing tracking query parameters. | 9.45.51 ~ 8.12.54 |
+| `Settings for YouTube Music` | Applies mandatory patches to implement ReVanced Extended settings into the application. | 9.45.51 ~ 8.12.54 |
+| `Settings menu filter` | Adds an option to hide items on the standard YouTube Music settings screen by their visible name. | 9.45.51 ~ 8.12.54 |
+| `Skip silence` | Adds an option to automatically skip silent pauses in audio playback. | 9.45.51 ~ 8.12.54 |
+| `SponsorBlock` | Adds options to enable and configure SponsorBlock, which can skip undesired video segments, such as non-music sections. | 9.45.51 ~ 8.12.54 |
+| `Spoof app version` | Adds options to spoof the YouTube Music client version. This can be used to restore old UI elements and features. | 9.45.51 ~ 8.12.54 |
+| `Spoof app version for lyrics` | Adds options to spoof the YouTube Music client version. This can be used to restore old lyrics UI. | 9.45.51 ~ 8.12.54 |
+| `Spoof video streams` | Adds options to spoof the client video streams to fix playback. | 9.45.51 ~ 8.12.54 |
+| `Theme` | Changes the app's dark theme to the values specified in patch options. | 9.45.51 ~ 8.12.54 |
+| `Third-party lyrics` | Adds an option to show synced lyrics with experience enhancement from 19+ providers in the lyrics panel. | 9.45.51 ~ 9.15.51 |
+| `Track crossfade` | Adds a true dual-player crossfade between consecutive tracks. Requires YouTube Music 9.00 or newer; on older versions the patch is a no-op. | 9.45.51 ~ 8.12.54 |
+| `Translations for YouTube Music` | Add translations or remove string resources. | 9.45.51 ~ 8.12.54 |
+| `Unlock smart downloads` | Automatically saves songs as they play using native downloads on YouTube Music 7.25 or later | 9.45.51 ~ 8.12.54 |
+| `Video playback` | Adds options to customize settings related to video playback, such as default video quality and playback speed. | 9.45.51 ~ 8.12.54 |
+| `Visual preferences icons for YouTube Music` | Adds icons to specific preferences in the settings. | 9.45.51 ~ 8.12.54 |
+| `Watch history` | Adds an option to change the domain of the watch history or check its status. | 9.45.51 ~ 8.12.54 |
 </details>
 
 
