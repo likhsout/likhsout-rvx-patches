@@ -57,7 +57,7 @@ jobs:
       - name: Locate MPP artifact
         id: artifact
         run: |
-          MPP_FILE="$(ls patches/build/libs/patches-*.mpp | grep -v -E '-(javadoc|sources)\.mpp$' | head -n 1)"
+          MPP_FILE="$(find patches/build/libs -maxdepth 1 -name 'patches-*.mpp' ! -name '*-javadoc.mpp' ! -name '*-sources.mpp' | head -n 1)"
           if [ -z "$MPP_FILE" ] || [ ! -f "$MPP_FILE" ]; then
             echo "ERROR: No .mpp file found in patches/build/libs/"
             exit 1
