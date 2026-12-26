@@ -184,5 +184,13 @@ internal enum class PatchList(
     WATCH_HISTORY(
         "Watch history",
         "Adds an option to change the domain of the watch history or check its status."
+    ),
+    APPLE_MUSIC_ANIMATED_ARTWORK(
+        "Apple Music animated artwork",
+        "Adds an option to show animated Apple Music album covers in the player"
+    ),
+    UNLOCK_SMART_DOWNLOADS(
+        "Unlock smart downloads",
+        "Automatically saves songs as they play using native downloads on YouTube Music 7.25 or later"
     )
 }

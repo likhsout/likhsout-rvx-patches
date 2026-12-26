@@ -45,13 +45,13 @@ private const val SONG_MENU_FILTER =
     "Lapp/morphe/extension/music/patches/components/SongMenuFilter;"
 private const val PLAYLIST_PAGE_FILTER =
     "Lapp/morphe/extension/music/patches/components/PlaylistPageFilter;"
-private const val GET_GENERATED_REGISTRY =
+internal const val GET_GENERATED_REGISTRY =
     "Lcom/google/protobuf/ExtensionRegistryLite;->getGeneratedRegistry()Lcom/google/protobuf/ExtensionRegistryLite;"
 
 /**
  * @return The default instance field of a proto message, which the message is parsed with.
  */
-private fun protoDefaultInstance(messageType: String) = Fingerprint(
+internal fun protoDefaultInstance(messageType: String) = Fingerprint(
     definingClass = messageType,
     name = "<clinit>",
     filters = listOf(fieldAccess(definingClass = messageType, type = messageType, opcode = Opcode.SPUT_OBJECT))

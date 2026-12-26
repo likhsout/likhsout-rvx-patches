@@ -1143,4 +1143,10 @@ Side effect (Block request):
     <string name="revanced_webview_toast_no_network">Please check your network connection</string>
     <string name="revanced_webview_toast_unavailable">WebView is not available</string>
     <string name="revanced_webview_visitor_data" translatable="false">Visitor Data</string>
+    <string name="revanced_apple_music_artwork_title">Apple Music animated artwork</string>
+    <string name="revanced_apple_music_artwork_summary">Shows animated album covers in the player. Sends song titles, artists, album names, and device country to Apple Music for lookups, including during background playback. Apple also receives your IP address. Artwork is cached on this device</string>
+    <string name="revanced_smart_downloads_listened_title">Download songs you listen to</string>
+    <string name="revanced_smart_downloads_listened_summary">Saves each song as it plays until the song limit is reached. Requires native downloads</string>
+    <string name="revanced_smart_downloads_limit_title">Song limit</string>
+    <string name="revanced_smart_downloads_limit_summary">Limits how many different songs are requested for download</string>
 </resources>
