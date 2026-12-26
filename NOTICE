@@ -1,32 +1,5 @@
-NOTICE
-
-This software contains original work by anddea:
-https://github.com/anddea/revanced-patches
-
-Copyright (C) 2026 anddea
-
-=============
-
-microG Project Team NOTICE
-
-Portions of this software incorporate or are derived from code provided by the microG Project:
-https://github.com/microg/GmsCore
-
-Copyright 2020 microG Project Team
-Licensed under the Apache License, Version 2.0.
-
-=============
-
-Reseam NOTICE
-
-Portions of this software incorporate or are derived from code provided by the Reseam project:
-https://git.reseam.app/reseam/patches.
-
-=============
-
 Morphe NOTICE
 
-Portions of this software incorporate or are derived from code provided by the Morphe software project:
 https://github.com/MorpheApp/morphe-patches
 
 =============
@@ -54,3 +27,43 @@ GPLv3 Section 7e: Declining Grant of Trademark Rights
 This License does not grant any rights or permission under trademark law
 to use the name "Morphe" or any of the Program's trade names, trademarks,
 service marks, or logos.
+
+=============
+
+Likhsout RVX Patches — Modification & Origin Notice (GPLv3 Section 7c)
+
+Modified and maintained by likhsout:
+https://github.com/likhsout/likhsout-rvx-patches
+
+This repository is an independent, community-maintained derivative work
+combining Morphe-compatible patches, RVX customizations, and personal defaults.
+It is not affiliated with, endorsed by, or officially supported by Morphe,
+ReVanced, anddea, inotia00, microG, or Google.
+
+=============
+
+anddea (RVX) NOTICE
+
+This software contains original work by anddea:
+https://github.com/anddea/revanced-patches
+
+Copyright (C) 2026 anddea
+
+=============
+
+ReVanced & inotia00 NOTICE
+
+Portions of this software incorporate or are derived from code provided by:
+- ReVanced: https://github.com/ReVanced/revanced-patches
+- inotia00 (ReVanced Extended): https://github.com/inotia00/revanced-patches
+
+=============
+
+microG Project Team NOTICE
+
+Portions of this software incorporate or are derived from code provided by the microG Project:
+https://github.com/microg/GmsCore
+https://github.com/MorpheApp/MicroG-RE
+
+Copyright 2020 microG Project Team
+Licensed under the Apache License, Version 2.0.

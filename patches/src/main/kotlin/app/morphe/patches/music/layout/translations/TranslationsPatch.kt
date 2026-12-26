@@ -39,7 +39,7 @@ val translationsBytecodePatch = bytecodePatch {
         addLinkPreference(
             CategoryType.MISC,
             "revanced_translations",
-            "https://rvxtranslate.vercel.app/"
+            "https://github.com/likhsout/likhsout-rvx-patches"
         )
     }
 }

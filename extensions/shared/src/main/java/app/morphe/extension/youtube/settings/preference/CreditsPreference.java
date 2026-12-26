@@ -1,24 +1,15 @@
 package app.morphe.extension.youtube.settings.preference;
 
 import android.content.Context;
-import android.content.Intent;
-import android.net.Uri;
-import android.preference.Preference;
 import android.util.AttributeSet;
 
+import app.morphe.extension.shared.settings.preference.CreditsDialogPreference;
+
 /**
- * Allows tapping the Gemini about preference to open the Gemini website.
+ * Displays the in-app Open-source licenses & Credits dialog in YouTube settings.
  */
 @SuppressWarnings({"unused", "deprecation"})
-public class CreditsPreference extends Preference {
-    {
-        setOnPreferenceClickListener(pref -> {
-            Intent i = new Intent(Intent.ACTION_VIEW);
-            i.setData(Uri.parse("https://github.com/anddea/revanced-patches/wiki/Credits"));
-            pref.getContext().startActivity(i);
-            return false;
-        });
-    }
+public class CreditsPreference extends CreditsDialogPreference {
 
     public CreditsPreference(Context context, AttributeSet attrs, int defStyleAttr, int defStyleRes) {
         super(context, attrs, defStyleAttr, defStyleRes);

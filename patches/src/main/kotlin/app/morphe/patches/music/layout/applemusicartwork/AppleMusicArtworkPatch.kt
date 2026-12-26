@@ -54,7 +54,7 @@ internal object PlayerThumbnailConstructorFingerprint : Fingerprint(
 val appleMusicArtworkPatch = bytecodePatch(
     APPLE_MUSIC_ANIMATED_ARTWORK.title,
     APPLE_MUSIC_ANIMATED_ARTWORK.summary,
-    default = false,
+    default = true,
 ) {
     compatibleWith(COMPATIBILITY_YOUTUBE_MUSIC)
     dependsOn(sharedExtensionPatch, settingsPatch, resourceMappingPatch)
@@ -81,7 +81,7 @@ val appleMusicArtworkPatch = bytecodePatch(
         addSwitchPreference(
             CategoryType.PLAYER,
             "revanced_apple_music_artwork",
-            "false"
+            "true"
         )
         APPLE_MUSIC_ANIMATED_ARTWORK.included = true
     }

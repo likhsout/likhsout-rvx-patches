@@ -1,5 +1,5 @@
 {
-  "version": "v5.0.0-morphe.3",
+  "version": "v5.0.0-likhsout-v1",
   "patches": [
     {
       "name": "Ambient mode control",
@@ -62,7 +62,7 @@
     {
       "name": "Apple Music animated artwork",
       "description": "Adds an option to show animated Apple Music album covers in the player",
-      "use": false,
+      "use": true,
       "dependencies": [
         "BytecodePatch",
         "ResourcePatch",
@@ -438,9 +438,10 @@
           "description": "Icon used by Android and selected by default in the app. Choose Custom to use the Custom icon folder, or enter a resource folder path. Mounted (root) installs require patching again to change the launcher icon.",
           "required": true,
           "type": "java.lang.String (Kotlin reflection is not available)",
-          "default": "original",
+          "default": "likhsout_crimson",
           "values": {
             "Stock": "original",
+            "Likhsout Crimson": "likhsout_crimson",
             "AFN Blue": "afn_blue",
             "AFN Red": "afn_red",
             "MMT": "mmt",
@@ -513,9 +514,10 @@
           "description": "Icon used by Android and selected by default in the app. Choose Custom to use the Custom icon folder, or enter a resource folder path. Mounted (root) installs require patching again to change the launcher icon.",
           "required": true,
           "type": "java.lang.String (Kotlin reflection is not available)",
-          "default": "original",
+          "default": "likhsout_crimson",
           "values": {
             "Stock": "original",
+            "Likhsout Crimson": "likhsout_crimson",
             "AFN Blue": "afn_blue",
             "AFN Red": "afn_red",
             "MMT": "mmt",
@@ -1241,7 +1243,7 @@
           "description": "The vendor's group ID for GmsCore. Do not change this option, if you do not know what you are doing.",
           "required": true,
           "type": "java.lang.String (Kotlin reflection is not available)",
-          "default": "app.revanced",
+          "default": "app.morphe",
           "values": {
             "ReVanced MicroG": "app.revanced",
             "Morphe MicroG": "app.morphe",
@@ -1326,7 +1328,7 @@
           "description": "The vendor's group ID for GmsCore. Do not change this option, if you do not know what you are doing.",
           "required": true,
           "type": "java.lang.String (Kotlin reflection is not available)",
-          "default": "app.revanced",
+          "default": "app.morphe",
           "values": {
             "ReVanced MicroG": "app.revanced",
             "Morphe MicroG": "app.morphe",

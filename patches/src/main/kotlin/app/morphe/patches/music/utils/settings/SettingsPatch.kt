@@ -509,6 +509,16 @@ val settingsPatch = resourcePatch(
             "revanced_app_info"
         )
 
+        /**
+         * add in-app open-source licenses & credits dialog (GPLv3 §5 & §7)
+         */
+        addCustomPreference(
+            category = CategoryType.MISC,
+            key = "revanced_credits",
+            tag = "app.morphe.extension.shared.settings.preference.CreditsDialogPreference",
+            setSummary = true,
+        )
+
         // Morphe's dedicated Miniplayer screen is assembled after all patches add their controls.
         ResourceUtils.editPreferenceCategory(CategoryType.PLAYER.value) {
             val miniplayerKeys = setOf(

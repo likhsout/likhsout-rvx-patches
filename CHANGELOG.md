@@ -1,3 +1,22 @@
+# [5.0.0-likhsout-v1](https://github.com/likhsout/likhsout-rvx-patches/releases/tag/v5.0.0-likhsout-v1) (2026-12-26)
+
+
+### Features
+
+* **Standalone repository:** Initial release under [`likhsout/likhsout-rvx-patches`](https://github.com/likhsout/likhsout-rvx-patches) with full Git history preserved and `upstream-main` tracking.
+* **Custom branding icon:** Add new `Likhsout Crimson` dark AMOLED glowing crimson icon for both **YouTube** and **YouTube Music** (adaptive foreground/background, monochrome themed icon, splash, and header assets) and set it as the default icon.
+* **GPLv3 & Morphe NOTICE compliance:** Add in-app **Open-source licenses & credits** dialog (`CreditsDialogPreference`) to both **YouTube** and **YouTube Music** settings displaying the verbatim **Morphe NOTICE**, GPLv3 notice, and accurate credits to Morphe, ReVanced, anddea (RVX), inotia00, microG / Morphe MicroG-RE, and third-party libraries.
+* **Custom defaults:**
+  * Set **Morphe MicroG** (`app.morphe`) as the default GmsCore vendor (keeping `ReVanced MicroG` and other presets available).
+  * Enable **Apple Music animated artwork** by default on YouTube Music.
+  * Keep **Android VR** (`ANDROID_VR_SABR`) as the default spoof client on YouTube Music (fixes 1:00 mute).
+  * Keep **Glass menus** enabled by default (includes YTM startup crash fix).
+
+### Cleanup
+
+* Replace external `rvxtranslate.vercel.app` metadata and translation preference links with `https://github.com/likhsout/likhsout-rvx-patches`.
+* Update `patches/build.gradle.kts`, `NOTICE`, and `README.md` with clear origin marking and accurate upstream attribution.
+
 # [5.0.0-morphe.3](https://github.com/likhsout/rvx-morphe-patches/compare/v5.0.0-morphe.2...v5.0.0-morphe.3) (2026-12-26)
 
 

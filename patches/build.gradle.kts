@@ -11,12 +11,12 @@ group = "app.morphe"
 
 patches {
     about {
-        name = "RVX Patches"
-        description = "Patches for RVX"
-        source = "git@github.com:likhsout/rvx-morphe-patches.git"
-        author = "Aaron Veil (anddea)"
-        contact = "https://github.com/likhsout/rvx-morphe-patches/issues"
-        website = "https://rvxtranslate.vercel.app/"
+        name = "Likhsout RVX Patches"
+        description = "Community-maintained Morphe-compatible RVX patches for YouTube and YouTube Music"
+        source = "git@github.com:likhsout/likhsout-rvx-patches.git"
+        author = "likhsout (based on Morphe, ReVanced, anddea & inotia00)"
+        contact = "https://github.com/likhsout/likhsout-rvx-patches/issues"
+        website = "https://github.com/likhsout/likhsout-rvx-patches"
         license = "GNU General Public License v3.0"
     }
 }

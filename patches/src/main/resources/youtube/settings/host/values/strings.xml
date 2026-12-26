@@ -787,7 +787,8 @@ Limitation: Back button on the toolbar may not work"</string>
     <string name="revanced_change_youtube_header_title">Change YouTube header</string>
     <string name="revanced_confirm_user_dialog_title">Are you sure you want to proceed?</string>
     <string name="revanced_copy_error">Failed to copy text</string>
-    <string name="revanced_credits_title">Credits</string>
+    <string name="revanced_credits_summary">View Morphe NOTICE, GPLv3 license, and upstream project credits</string>
+    <string name="revanced_credits_title">Open-source licenses &amp; credits</string>
     <string name="revanced_custom_dpi_summary">Forced display density in dots-per-inch for this app only (0 = system default)</string>
     <string name="revanced_custom_dpi_title">Custom DPI</string>
     <string name="revanced_custom_filter_strings_summary">List of component path builder strings to filter, separated by new lines</string>
@@ -1929,6 +1930,7 @@ Known issue: When this setting is enabled, YouTube Doodles are not clickable"</s
     <string name="revanced_hide_zoom_overlay_summary_on">Zoom overlay is hidden</string>
     <string name="revanced_hide_zoom_overlay_title">Hide zoom overlay</string>
     <string name="revanced_icon_afn_blue">Afn Blue</string>
+    <string name="revanced_icon_likhsout_crimson">Likhsout Crimson</string>
     <string name="revanced_icon_afn_red">Afn Red</string>
     <string name="revanced_icon_custom">Custom</string>
     <string name="revanced_icon_default">Stock</string>

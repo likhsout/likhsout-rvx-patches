@@ -88,6 +88,7 @@ private const val ADAPTIVE_ICON_MONOCHROME_FILE_NAME =
 private const val DEFAULT_ICON = "youtube"
 
 private val availableIcon = listOf(
+    BrandingIcon("likhsout_crimson", "Likhsout Crimson", true),
     BrandingIcon("afn_blue", "AFN Blue", true),
     BrandingIcon("afn_red", "AFN Red", true),
     BrandingIcon("mmt", "MMT", true),
@@ -250,7 +251,7 @@ val customBrandingPatch = resourcePatch(
     )
     val appIconOption = stringOption(
         key = "appIcon",
-        default = "original",
+        default = "likhsout_crimson",
         values = mapOf("Stock" to "original") +
             availableIcon.associate { it.label to it.key } + mapOf("Custom" to "custom"),
         title = "App icon",
@@ -280,7 +281,7 @@ val customBrandingPatch = resourcePatch(
             brandingConfig,
             customNameOption.value?.trim()?.takeIf { it.isNotEmpty() },
             customIconOption.value?.trim()?.takeIf { it.isNotEmpty() },
-            appIconOption.value ?: "original",
+            appIconOption.value ?: "likhsout_crimson",
         )
         installYouTubeRvxSettingsIconLayout()
         addPreference(
