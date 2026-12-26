@@ -13,9 +13,9 @@ patches {
     about {
         name = "RVX Patches"
         description = "Patches for RVX"
-        source = "git@github.com:anddea/revanced-patches.git"
+        source = "git@github.com:likhsout/rvx-morphe-patches.git"
         author = "Aaron Veil (anddea)"
-        contact = "https://github.com/anddea/revanced-patches/issues"
+        contact = "https://github.com/likhsout/rvx-morphe-patches/issues"
         website = "https://rvxtranslate.vercel.app/"
         license = "GNU General Public License v3.0"
     }
