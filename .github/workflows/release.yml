@@ -91,7 +91,7 @@ jobs:
             if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
               git push origin "HEAD:${{ github.ref_name }}"
             else
-              git push origin HEAD:morphe-v5
+              git push origin HEAD:main
             fi
           fi
 
