@@ -14,13 +14,17 @@
 [![Morphe Compatible](https://img.shields.io/badge/Morphe-Compatible-e5092a.svg)](https://github.com/MorpheApp/morphe-manager)
 </div>
 
+<p align="center">
+  <a href="https://morphe.software/add-source?github=likhsout/likhsout-rvx-patches&name=Likhsout%20RVX%20Patches">
+    <img src="assets/add-to-morphe.svg" alt="Add Likhsout RVX Patches to Morphe Manager" height="54" />
+  </a>
+</p>
+
 ---
 
 ## ➕ Add to Morphe Manager
 
-[![Add Likhsout RVX Patches to Morphe Manager](https://img.shields.io/badge/Add%20to-Morphe%20Manager-e5092a?style=for-the-badge)](https://morphe.software/add-source?github=likhsout/likhsout-rvx-patches&name=Likhsout%20RVX%20Patches)
-
-Or paste this repository URL into Morphe Manager's patch source settings:
+Or paste this repository URL manually into Morphe Manager's patch source settings:
 
 ```text
 https://github.com/likhsout/likhsout-rvx-patches

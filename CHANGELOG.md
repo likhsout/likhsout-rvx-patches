@@ -1,3 +1,12 @@
+# [5.0.0-likhsout-v2](https://github.com/likhsout/likhsout-rvx-patches/compare/v5.0.0-likhsout-v1...v5.0.0-likhsout-v2) (2026-12-26)
+
+
+### Styles & Documentation
+
+* **Custom branding icons:** Redesign `Likhsout Crimson` YouTube & YouTube Music icons as clean, flat-gradient geometric SVGs (obsidian-crimson rounded squares with crisp centered play triangles), and re-render all adaptive launcher, legacy, splash, and README PNG assets via `rsvg-convert`.
+* **Add to Morphe button:** Add a custom centered obsidian-and-crimson `Add to Morphe` SVG pill button (`assets/add-to-morphe.svg`) to the README hero header.
+* **Documentation:** Replace `§7(c)` / `§` symbols with plain `Section 7(c)` / `Sections 5 and 7` wording in `README.md` and `SettingsPatch.kt`.
+
 # [5.0.0-likhsout-v1](https://github.com/likhsout/likhsout-rvx-patches/releases/tag/v5.0.0-likhsout-v1) (2026-12-26)
 
 

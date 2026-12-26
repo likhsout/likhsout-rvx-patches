@@ -1,5 +1,5 @@
 {
-  "version": "v5.0.0-likhsout-v1",
+  "version": "v5.0.0-likhsout-v2",
   "patches": [
     {
       "name": "Ambient mode control",
