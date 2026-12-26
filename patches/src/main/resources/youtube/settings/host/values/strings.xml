@@ -3246,4 +3246,10 @@ Authorization is required to request translation with live voices for videos tha
     <string name="morphe_glass_menus_blur_summary">How much the content behind the menu is blurred</string>
     <string name="morphe_glass_menus_dim_title">Dim</string>
     <string name="morphe_glass_menus_dim_summary">How much the screen around a bottom sheet is darkened</string>
+    <string name="revanced_hide_shorts_lens_button_title">Hide Lens button</string>
+    <string name="revanced_hide_shorts_lens_button_summary">Hides the Lens button while a Short is paused</string>
+    <string name="revanced_hide_toolbar_messages_button_title">Hide Messages button</string>
+    <string name="revanced_hide_toolbar_messages_button_summary">Hides the Messages button from the toolbar when YouTube shows it</string>
+    <string name="revanced_video_codec_title">Video codec</string>
+    <string name="revanced_video_codec_summary">Auto: Disables AV1 if the device has no hardware AV1 decoder\nDefault: Keeps YouTube default\nVP9: Prefers VP9 over AV1</string>
 </resources>

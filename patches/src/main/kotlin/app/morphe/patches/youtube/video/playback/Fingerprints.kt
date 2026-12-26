@@ -310,3 +310,19 @@ internal object LegacyAudioOffloadEnabledFingerprint : Fingerprint(
         Opcode.RETURN
     )
 )
+
+internal class CodecSupportCheckFingerprint(classType: String) : Fingerprint(
+    definingClass = classType,
+    returnType = "Z",
+    custom = { method, _ ->
+        val types = method.parameterTypes
+        types.size >= 6 &&
+            types[0].toString() == "Ljava/lang/String;" &&
+            types[1].toString() == "Ljava/lang/String;" &&
+            types[2].toString() == "Z" &&
+            types[3].toString() == "Ljava/util/Set;" &&
+            types[4].toString() == "Ljava/util/Set;" &&
+            ((types.size == 6 && types[5].toString() == "I") ||
+                (types.size == 7 && types[5].toString().startsWith("L") && types[6].toString() == "I"))
+    }
+)

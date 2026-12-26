@@ -1444,4 +1444,14 @@
         <item>CLASSIC_TWO_ROWS</item>
         <item>MINIMAL</item>
     </string-array>
+    <string-array name="revanced_video_codec_entries">
+        <item>Auto</item>
+        <item>Default</item>
+        <item>VP9</item>
+    </string-array>
+    <string-array name="revanced_video_codec_entry_values">
+        <item>AUTO</item>
+        <item>DEFAULT</item>
+        <item>VP9</item>
+    </string-array>
 </resources>

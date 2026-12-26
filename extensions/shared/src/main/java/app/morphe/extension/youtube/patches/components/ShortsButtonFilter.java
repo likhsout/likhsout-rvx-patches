@@ -160,6 +160,7 @@ public final class ShortsButtonFilter extends Filter {
     private final StringFilterGroup subscribeButton;
     private final StringFilterGroup joinButton;
     private final StringFilterGroup pausedOverlayButtons;
+    private final StringFilterGroup lensPausedState;
     private final StringFilterGroup metaPanelButton;
     private final ByteArrayFilterGroupList pausedOverlayButtonsGroupList = new ByteArrayFilterGroupList();
 
@@ -188,9 +189,11 @@ public final class ShortsButtonFilter extends Filter {
 
         pausedOverlayButtons = new StringFilterGroup(
                 null,
-                "lens_paused_state",
                 "shorts_paused_state"
         );
+
+        // Ported from Lavin: the standalone Lens pill has no child button path.
+        lensPausedState = new StringFilterGroup(null, "lens_paused_state");
 
         StringFilterGroup channelBar = new StringFilterGroup(
                 Settings.HIDE_SHORTS_CHANNEL_BAR,
@@ -321,7 +324,7 @@ public final class ShortsButtonFilter extends Filter {
         if (IS_20_22_OR_GREATER) {
             addPathCallbacks(
                     suggestedAction, joinButton, subscribeButton, metaPanelButton,
-                    pausedOverlayButtons, autoDubbedLabel, channelBar, videoLinkLabel,
+                    pausedOverlayButtons, lensPausedState, autoDubbedLabel, channelBar, videoLinkLabel,
                     videoTitle, reelSoundMetadata, infoPanel, liveHeader, livePreview,
                     previewComment, soundButton, stickers, likeButton, saveButton, shortsCommentsPanel,
                     likeFountain, shortsActionBar
@@ -329,7 +332,7 @@ public final class ShortsButtonFilter extends Filter {
         } else {
             addPathCallbacks(
                     suggestedAction, actionButton, joinButton, subscribeButton, metaPanelButton,
-                    pausedOverlayButtons, autoDubbedLabel, channelBar, videoLinkLabel,
+                    pausedOverlayButtons, lensPausedState, autoDubbedLabel, channelBar, videoLinkLabel,
                     videoTitle, reelSoundMetadata, infoPanel, liveHeader, livePreview,
                     previewComment, soundButton, stickers, likeButton, saveButton, shortsCommentsPanel,
                     likeFountain, shortsActionBar
@@ -550,6 +553,11 @@ public final class ShortsButtonFilter extends Filter {
             }
             // Suggested actions can be at the start or in the middle of a path.
             return suggestedActionsGroupList.check(buffer).isFiltered();
+        }
+
+        if (matchedGroup == lensPausedState) {
+            return Settings.HIDE_SHORTS_LENS_BUTTON.get()
+                    || Settings.HIDE_SHORTS_PAUSED_OVERLAY_BUTTONS.get();
         }
 
         if (matchedGroup == pausedOverlayButtons) {

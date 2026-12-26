@@ -10,6 +10,7 @@ internal object Constants {
         name = "YouTube Music",
         packageName = YOUTUBE_MUSIC_PACKAGE_NAME,
         targets = listOf(
+            AppTarget(version = "9.45.51", isExperimental = true, minSdk = 26),
             AppTarget(version = "9.40.51", isExperimental = true, minSdk = 26),
             AppTarget(version = "9.15.51", minSdk = 26),
             AppTarget(version = "8.30.54", minSdk = 26),

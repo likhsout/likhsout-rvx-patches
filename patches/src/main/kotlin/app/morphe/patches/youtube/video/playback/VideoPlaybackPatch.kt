@@ -713,6 +713,19 @@ val videoPlaybackPatch = bytecodePatch(
             )
         }
 
+        // Reject AV1 in YouTube's codec support check when Video codec prefers VP9.
+        val vp9ClassType = Vp9CapabilityFingerprint.classDef.type
+        CodecSupportCheckFingerprint(vp9ClassType).matchOrNull()?.method?.apply {
+            addInstructionsWithLabels(
+                0, """
+                    invoke-static { p2 }, $EXTENSION_VP9_CODEC_CLASS_DESCRIPTOR->allowCodec(Ljava/lang/String;)Z
+                    move-result v0
+                    if-nez v0, :allow
+                    return v0
+                    """, ExternalLabel("allow", getInstruction(0))
+            )
+        }
+
         // endregion
 
         // region Disable audio offload if audio pitch controls are enabled.
