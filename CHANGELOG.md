@@ -1,3 +1,39 @@
+# [5.0.0-morphe.3](https://github.com/likhsout/rvx-morphe-patches/compare/v5.0.0-morphe.2...v5.0.0-morphe.3) (2026-12-26)
+
+
+### Features
+
+* **YouTube Music - Spoof video streams:** Change default client from `visionOS` (`VISIONOS_1_02`) to `Android VR` (`ANDROID_VR_SABR`) to prevent playback muting/cutoff at 1:00 ([99fe072](https://github.com/likhsout/rvx-morphe-patches/commit/99fe07292))
+
+### Bug Fixes
+
+* **Spoof video streams - MWEB client:** Disable player JS for `MWEB` (`usePlayerJs = false`) ([99fe072](https://github.com/likhsout/rvx-morphe-patches/commit/99fe07292))
+* **YouTube Music - PoToken WebView:** Keep BotGuard WebView referenced when initialized without an active Activity (e.g. Android Auto) ([99fe072](https://github.com/likhsout/rvx-morphe-patches/commit/99fe07292))
+
+# [5.0.0-morphe.2](https://github.com/likhsout/rvx-morphe-patches/compare/v5.0.0-morphe.1...v5.0.0-morphe.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **Glass menus:** Always preserve `p0` in `DrawableColorHookPatch` to fix startup crash on YouTube Music and YouTube `< 21.07` ([4231596](https://github.com/likhsout/rvx-morphe-patches/commit/423159650))
+* **CI:** Read release version from `gradle.properties` by default on `workflow_dispatch` ([7f411a8](https://github.com/likhsout/rvx-morphe-patches/commit/7f411a89e))
+
+# [5.0.0-morphe.1](https://github.com/likhsout/rvx-morphe-patches/compare/v4.4.0-dev.9...v5.0.0-morphe.1) (2026-12-26)
+
+
+### Features
+
+* **GmsCore support:** Add `Morphe MicroG` (`app.morphe`) preset alongside `ReVanced MicroG` with dynamic download link to `MorpheApp/MicroG-RE/releases/latest` ([49990b5](https://github.com/likhsout/rvx-morphe-patches/commit/49990b558))
+* **YouTube & YouTube Music:** Backport `Glass menus` patch (`83b6395`) ([f9a1be4](https://github.com/likhsout/rvx-morphe-patches/commit/f9a1be4bc))
+* **YouTube Music:** Backport `Apple Music animated artwork` (`default = false`) and `Unlock smart downloads` patches ([ca97bfd](https://github.com/likhsout/rvx-morphe-patches/commit/ca97bfd87))
+* **YouTube & YouTube Music:** Backport `Hide Lens button` (Shorts), `Hide Messages button` (Toolbar), `Video codec` setting (Auto/Default/VP9 with hardware AV1 detection), and YouTube Music `9.45.51` experimental target ([ccd5a3a](https://github.com/likhsout/rvx-morphe-patches/commit/ccd5a3a12))
+* **Build:** Upgrade toolchain to `software.morphe.patches` `2.3.1`, `io.github.morpheapp:morphe-patcher` `2.9.0`, `smali` `a68ae1212f`, and AGP `9.5.3` ([e2eac0c](https://github.com/likhsout/rvx-morphe-patches/commit/e2eac0c28))
+* **CI:** Add `GITHUB_TOKEN`-only GitHub Actions release workflow (`workflow_dispatch` + `v*` tags) ([b02669a](https://github.com/likhsout/rvx-morphe-patches/commit/b02669a1a))
+
+### Bug Fixes
+
+* **YouTube & YouTube Music:** Backport IPv6 Happy Eyeballs (`OkHttpURLConnection` + OkHttp `5.3.2` for `compileSdk 35`), VOT audio recovery and stale seek gating (`0e429b8`), editable playlist original titles (`06033e4`), and YouTube Music tap-and-hold redirect fix (`a685af8`) ([0e6f1cc](https://github.com/likhsout/rvx-morphe-patches/commit/0e6f1cc00), [6c0b722](https://github.com/likhsout/rvx-morphe-patches/commit/6c0b72290))
+
 # [4.4.0-dev.9](https://github.com/anddea/revanced-patches/compare/v4.4.0-dev.8...v4.4.0-dev.9) (2026-11-23)
 
 
