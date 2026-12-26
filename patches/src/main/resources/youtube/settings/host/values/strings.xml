@@ -3237,4 +3237,13 @@ Authorization is required to request translation with live voices for videos tha
     <string name="revanced_yandex_transcribe_subtitles_title">Yandex transcription</string>
     <string name="sb_offline_segments_summary">Save SponsorBlock segments for downloaded videos</string>
     <string name="sb_offline_segments_title">Offline segments</string>
+    <string name="morphe_glass_menus_screen_title">Glass menus</string>
+    <string name="morphe_glass_menus_title">Enable glass menus</string>
+    <string name="morphe_glass_menus_summary">Shows menus and bottom sheets as frosted glass, with the content behind them blurred on Android 12 and newer. Menus remain nearly opaque when neither system nor in-app blur is available.</string>
+    <string name="morphe_glass_menus_opacity_title">Glass opacity</string>
+    <string name="morphe_glass_menus_opacity_summary">How much the menu covers the blurred content (0 is clear, 100 is opaque)</string>
+    <string name="morphe_glass_menus_blur_title">Blur</string>
+    <string name="morphe_glass_menus_blur_summary">How much the content behind the menu is blurred</string>
+    <string name="morphe_glass_menus_dim_title">Dim</string>
+    <string name="morphe_glass_menus_dim_summary">How much the screen around a bottom sheet is darkened</string>
 </resources>

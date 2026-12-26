@@ -374,5 +374,9 @@ internal enum class PatchList(
     WIDE_SEARCH_BAR(
         "Wide search bar",
         "Adds a wide search bar to the top of the home and subscription feed."
+    ),
+    GLASS_MENUS(
+        "Glass menus",
+        "Adds frosted glass menus and bottom sheets on Android 12 and newer"
     )
 }

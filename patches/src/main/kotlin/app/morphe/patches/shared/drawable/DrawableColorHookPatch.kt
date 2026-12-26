@@ -41,6 +41,7 @@
 
 package app.morphe.patches.shared.drawable
 
+import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.bytecodePatch
@@ -96,4 +97,12 @@ internal fun addDrawableColorHook(
             """
     )
     offset += 2
+}
+
+internal fun addDrawableColorObserver(methodDescriptor: String) {
+    insertMethod.addInstruction(
+        insertIndex + offset,
+        "invoke-static { p0, v$insertRegister }, $methodDescriptor"
+    )
+    offset += 1
 }

@@ -192,5 +192,9 @@ internal enum class PatchList(
     UNLOCK_SMART_DOWNLOADS(
         "Unlock smart downloads",
         "Automatically saves songs as they play using native downloads on YouTube Music 7.25 or later"
+    ),
+    GLASS_MENUS(
+        "Glass menus",
+        "Adds frosted glass menus and bottom sheets on Android 12 and newer"
     )
 }

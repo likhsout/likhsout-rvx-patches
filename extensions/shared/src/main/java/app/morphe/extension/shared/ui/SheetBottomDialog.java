@@ -33,6 +33,7 @@ import androidx.annotation.Nullable;
 import java.util.ArrayList;
 import java.util.List;
 
+import app.morphe.extension.shared.patches.glassmenus.GlassMenusPatch;
 import app.morphe.extension.shared.utils.BaseThemeUtils;
 import app.morphe.extension.shared.utils.Utils;
 
@@ -91,6 +92,9 @@ public class SheetBottomDialog {
         dialog.setAnimView(dragContainer);
         dialog.setAnimationDuration(animationDuration);
 
+        if (GlassMenusPatch.isPatchIncluded()) {
+            GlassMenusPatch.onSlideDialog(dialog);
+        }
         return dialog;
     }
 
