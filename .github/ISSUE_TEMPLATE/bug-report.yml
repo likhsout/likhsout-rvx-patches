@@ -6,12 +6,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        # ReVanced Extended bug report
+        # Likhsout RVX Patches bug report
 
         Before creating a new bug report, please keep the following in mind:
 
-        - If your bug is not related to [unique features](https://github.com/anddea/revanced-patches/wiki/Unique-features), open your bug report in [Morphe](https://github.com/MorpheApp/morphe-patches/issues) first.
-        - **Do not submit a duplicate bug report**: You can review existing bug reports [here](https://github.com/anddea/revanced-patches/labels/Bug%20report).
+        - **Do not submit a duplicate bug report**: You can review existing bug reports [here](https://github.com/likhsout/likhsout-rvx-patches/labels/Bug%20report).
+        - If your bug is in an upstream patch, consider checking [Morphe](https://github.com/MorpheApp/morphe-patches/issues) or [anddea/revanced-patches](https://github.com/anddea/revanced-patches/issues) as well.
         - **Check if this issue reproduces in unpatched apps as well**: Most bugs can also be reproduced in unpatched apps.
   - type: dropdown
     attributes:

@@ -74,7 +74,7 @@ jobs:
           cat > patches-bundle.json <<EOF
           {
             "created_at": "$(date -u +%Y-%m-%dT%H:%M:%S)",
-            "description": "RVX Patches for Morphe (with Morphe MicroG 8+ preset)",
+            "description": "Likhsout RVX Patches — Morphe-compatible YouTube & YouTube Music patches with Likhsout Crimson branding and Morphe MicroG 8+ default",
             "download_url": "https://github.com/${{ github.repository }}/releases/download/${TAG}/${MPP_NAME}",
             "signature_download_url": "",
             "version": "${VERSION}"
