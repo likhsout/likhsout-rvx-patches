@@ -18,7 +18,9 @@
 
 ## ➕ Add to Morphe Manager
 
-Paste this repository URL into Morphe Manager's patch source settings:
+[![Add Likhsout RVX Patches to Morphe Manager](https://img.shields.io/badge/Add%20to-Morphe%20Manager-e5092a?style=for-the-badge)](https://morphe.software/add-source?github=likhsout/likhsout-rvx-patches&name=Likhsout%20RVX%20Patches)
+
+Or paste this repository URL into Morphe Manager's patch source settings:
 
 ```text
 https://github.com/likhsout/likhsout-rvx-patches
@@ -39,7 +41,7 @@ https://github.com/likhsout/likhsout-rvx-patches
 
 ## 🙏 Credits & Open-Source Attribution
 
-> **Origin Notice (GPLv3 §7(c)):** *Likhsout RVX Patches* is an independent derivative patch bundle modified and maintained by **[likhsout](https://github.com/likhsout)**. It is **not** affiliated with, endorsed by, or officially supported by Morphe, anddea, ReVanced, inotia00, microG, or Google.
+> **Origin Notice (GPLv3 Section 7(c)):** *Likhsout RVX Patches* is an independent derivative patch bundle modified and maintained by **[likhsout](https://github.com/likhsout)**. It is **not** affiliated with, endorsed by, or officially supported by Morphe, anddea, ReVanced, inotia00, microG, or Google.
 
 This project builds on the hard work of the following open-source projects and developers:
 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Likhsout Crimson YouTube Music">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E0B10"/>
+      <stop offset="1" stop-color="#0B0608"/>
+    </linearGradient>
+    <linearGradient id="discMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF3B5C"/>
+      <stop offset="1" stop-color="#C80828"/>
+    </linearGradient>
+    <linearGradient id="arcAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8FA0"/>
+      <stop offset="1" stop-color="#FF3B5C"/>
+    </linearGradient>
+    <linearGradient id="playGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF5F7"/>
+      <stop offset="1" stop-color="#FFD6DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- Outer geometric crimson vinyl disc -->
+  <circle cx="256" cy="256" r="168" fill="url(#discMain)"/>
+  <!-- Two crisp opposing geometric vinyl arc highlights -->
+  <path d="M256 122 A134 134 0 0 1 390 256" fill="none" stroke="url(#arcAccent)" stroke-width="18" stroke-linecap="round" opacity="0.65"/>
+  <path d="M256 390 A134 134 0 0 1 122 256" fill="none" stroke="url(#arcAccent)" stroke-width="18" stroke-linecap="round" opacity="0.65"/>
+  <!-- Clean concentric dark groove ring -->
+  <circle cx="256" cy="256" r="96" fill="none" stroke="#14080B" stroke-width="18"/>
+  <!-- Crisp centered rounded play triangle -->
+  <path d="M236 210 C230.5 206.8 224 210.8 224 217 L224 295 C224 301.2 230.5 305.2 236 302 L303 263 C308.5 259.8 308.5 252.2 303 249 Z" fill="url(#playGrad)"/>
+</svg>

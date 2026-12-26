@@ -510,7 +510,7 @@ val settingsPatch = resourcePatch(
         )
 
         /**
-         * add in-app open-source licenses & credits dialog (GPLv3 §5 & §7)
+         * add in-app open-source licenses & credits dialog (GPLv3 Sections 5 and 7)
          */
         addCustomPreference(
             category = CategoryType.MISC,
