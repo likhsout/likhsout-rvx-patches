@@ -10,6 +10,8 @@
 
 package app.morphe.extension.shared.spoof.potoken;
 
+import static app.morphe.extension.shared.patches.AppCheckPatch.IS_YOUTUBE_MUSIC;
+
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.os.Handler;
@@ -32,6 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicReference;
 
 // Ported Morphe PR 3663 with RVX package names for ResourceUtils/Utils.
 import app.morphe.extension.shared.utils.ResourceUtils;
@@ -150,6 +153,13 @@ public class PoTokenWebView {
         Utils.runOnMainThread(() -> {
             try {
                 PoTokenWebView instance = new PoTokenWebView(future);
+                if (IS_YOUTUBE_MUSIC && instance.webView.getParent() == null) {
+                    // Android Auto can start playback with only the service running, so no activity holds
+                    // the WebView while it loads BotGuard. Nothing else may reference it during that wait,
+                    // so keep the generator referenced until initialization completes.
+                    var pendingGenerator = new AtomicReference<>(instance);
+                    future.whenComplete((result, error) -> pendingGenerator.set(null));
+                }
                 instance.loadHtmlAndObtainBotGuard();
             } catch (Exception e) {
                 future.completeExceptionally(e);
