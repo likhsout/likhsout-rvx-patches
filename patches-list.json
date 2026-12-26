@@ -1,5 +1,5 @@
 {
-  "version": "v5.0.0-morphe.2",
+  "version": "v5.0.0-morphe.3",
   "patches": [
     {
       "name": "Ambient mode control",

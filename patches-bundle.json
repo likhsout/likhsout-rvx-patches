@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-26T08:41:22",
+  "created_at": "2026-12-26T09:02:38",
   "description": "RVX Patches for Morphe (with Morphe MicroG 8+ preset)",
-  "download_url": "https://github.com/likhsout/rvx-morphe-patches/releases/download/v5.0.0-morphe.2/patches-5.0.0-morphe.2.mpp",
+  "download_url": "https://github.com/likhsout/rvx-morphe-patches/releases/download/v5.0.0-morphe.3/patches-5.0.0-morphe.3.mpp",
   "signature_download_url": "",
-  "version": "5.0.0-morphe.2"
+  "version": "5.0.0-morphe.3"
 }
