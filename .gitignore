@@ -73,6 +73,9 @@ gradle-app.setting
 # Ignore vscode config
 .vscode/
 
+# IDE (Java language server) build output
+patches/bin/
+
 # Dependency directories
 node_modules/
 
