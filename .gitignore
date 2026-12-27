@@ -73,6 +73,30 @@ gradle-app.setting
 # Ignore vscode config
 .vscode/
 
+# IDE (Java language server) build output
+patches/bin/
+extensions/**/bin/
+
+# Kotlin compiler session files and error logs
+.kotlin/
+
+# Signing keys and local secrets
+*.keystore
+*.jks
+*.asc
+*.pem
+.env
+.env.*
+
+# Python tooling caches (xml_tools)
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Windows metadata
+Thumbs.db
+desktop.ini
+
 # Dependency directories
 node_modules/
 
